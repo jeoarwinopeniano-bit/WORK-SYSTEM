@@ -1,0 +1,14 @@
+@use 'variables' as *;
+
+@mixin surface($radius: $radius-card) {
+  background: $white;
+  border: 1px solid $line;
+  border-radius: $radius;
+}
+
+@mixin focus-ring {
+  &:focus-visible {
+    outline: 3px solid rgba($green, .18);
+    outline-offset: 2px;
+  }
+}
